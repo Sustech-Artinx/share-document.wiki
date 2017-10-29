@@ -9,8 +9,8 @@ github是一个共享虚拟主机的服务，它提供了分发版本控制以�
    
   4. 将你的用户名和注册邮箱告诉队长，审核之后队长发送邀请，加入队伍的organization（名称为：Sustech-Artinx）
 
-
-
+![test4](file:///E:/WizNote/My%20knowledge/temp/3001fdf4-bfcf-40c3-9b48-e7493fca5ee8/128/index_files/b1fbfbf3-9a6a-4526-aef3-2ea27c5c349d.png)
+test
 3. ##Web使用
 
     1. 登录Artinx的GitHub主页  https://github.com/Sustech-Artinx   
